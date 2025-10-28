@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: rgb(170, 221, 241);
+        }
+
+        .container {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+
+        }
+
+        .box1::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-bottom-left-radius: 135px;
+            border-bottom-right-radius: 0px;
+            height: 50%;
+            width: 250px;
+        }
+
+        .box1.red-box::before {
+            background: linear-gradient(135deg, #f82e0b, #fa7d9a);
+        }
+
+        .box1.voilet-box::before {
+            background: linear-gradient(135deg, rgb(93, 0, 93), rgb(235, 84, 235));
+        }
+
+        .box1.blue-box::before {
+            background: linear-gradient(135deg, rgb(41, 41, 234), rgb(124, 124, 245));
+        }
+
+        .box1.green-box::before {
+            background: linear-gradient(135deg, rgb(68, 139, 68), rgb(118, 237, 118));
+        }
+
+        .box1 {
+            background-color: white;
+            height: 400px;
+            width: 250px;
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 3px 7px 0.5px;
+            transition: 0.5s ease;
+        }
+        .box1:hover{
+            transform: scale(1.1);
+        }
+
+        .box1 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 90px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-no h2 {
+            color: white;
+            position: relative;
+            z-index: 1;
+            font-size: 50px;
+        }
+
+        .engineer {
+            font-size: 19px;
+            margin-top: 40px;
+        }
+
+        .para {
+            font-size: 14px;
+            margin-top: 20px;
+            width: 150px;
+        }
+
+        .btn {
+            border-radius: 40px;
+            margin-top: 20px;
+        }
+
+        .btn button {
+            color: white;
+            border: none;
+            padding: 8px 40px;
+            border-radius: 40px;
+        }
+
+        .red-btn button {
+            background: linear-gradient(100deg, #f52b07, #fa95ae);
+        }
+
+        .red-btn button:hover {
+            background: linear-gradient(200deg, #f92803, #f994ab, #ff2701);
+        }
+
+        .voilet-btn button {
+            background: linear-gradient(100deg, rgb(80, 0, 80), rgb(234, 135, 234));
+        }
+
+        .voilet-btn button:hover {
+            background: linear-gradient(200deg, rgb(93, 0, 93), rgb(235, 84, 235), rgb(93, 0, 93));
+        }
+
+        .blue-btn button {
+            background: linear-gradient(100deg, blue, rgb(130, 130, 243));
+        }
+
+        .blue-btn button:hover {
+            background: linear-gradient(200deg, rgb(41, 41, 234), rgb(124, 124, 245), rgb(41, 41, 234));
+        }
+
+        .green-btn button {
+            background: linear-gradient(100deg, rgb(56, 104, 56), rgb(164, 238, 164));
+        }
+
+        .green-btn button:hover {
+            background: linear-gradient(200deg, rgb(68, 139, 68), rgb(118, 237, 118), rgb(68, 139, 68));
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1 red-box">
+            <div class="card-no">
+                <h2>1</h2>
+            </div>
+            <div class="engineer">
+                <h4>Engineer CPP</h4>
+            </div>
+            <div class="para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </div>
+            <div class="btn red-btn"><button>HTML5</button></div>
+        </div>
+        <div class="box1 voilet-box">
+            <div class="card-no">
+                <h2>2</h2>
+            </div>
+            <div class="engineer">
+                <h4>Engineer CPP</h4>
+            </div>
+            <div class="para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </div>
+            <div class="btn voilet-btn"><button>CSS3</button></div>
+        </div>
+        <div class="box1 blue-box">
+            <div class="card-no">
+                <h2>3</h2>
+            </div>
+            <div class="engineer">
+                <h4>Engineer CPP</h4>
+            </div>
+            <div class="para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </div>
+            <div class="btn blue-btn"><button>HTML5</button></div>
+        </div>
+        <div class="box1 green-box">
+            <div class="card-no">
+                <h2>4</h2>
+            </div>
+            <div class="engineer">
+                <h4>Engineer CPP</h4>
+            </div>
+            <div class="para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </div>
+            <div class="btn green-btn"><button>CSS3</button></div>
+        </div>
+    </div>
+</body>
+</html>
